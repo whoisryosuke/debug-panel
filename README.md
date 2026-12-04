@@ -22,9 +22,27 @@ Perfect for prototyping and getting quick feedback, or presenting and allowing o
 ## How to use
 
 1. Install: `npm i @whoisryosuke/debug-panel`
-2. Use the hook `useDebug()` to create a debug input.
+2. Add the panel to your app somewhere:
 
 ```tsx
+import { DebugPanel } from "@whoisryosuke/debug-panel";
+
+function App() {
+  return (
+    <div>
+      <DebugPanel />
+    </div>
+  );
+}
+
+export default App;
+```
+
+3. Use the hook `useDebug()` to create a debug input.
+
+```tsx
+import { useDebug } from "@whoisryosuke/debug-panel";
+
 const YourComponent = () => {
   const { yourInput } = useDebug({
     // String input
@@ -44,7 +62,7 @@ const YourComponent = () => {
 
 The hook returns an object with the property/key name you provided (`yourInput` in this case).
 
-3. Need a specific input? Use the `type` prop to change it.
+4. Need a specific input? Use the `type` prop to change it.
 
 ```tsx
 const { yourInput } = useDebug({
