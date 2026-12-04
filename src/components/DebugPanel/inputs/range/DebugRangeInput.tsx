@@ -20,7 +20,7 @@ const DebugRangeInput = ({ id, type, data }: Props) => {
               ...item,
               data: {
                 ...item.data,
-                value: parseInt(e.currentTarget.value),
+                value: parseFloat(e.currentTarget.value),
               },
             }
           : item,
